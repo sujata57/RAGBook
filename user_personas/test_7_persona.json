@@ -1,0 +1,26 @@
+{
+  "frequent_topics": {
+    "notebook": 1,
+    "labeled": 1,
+    "document": 1,
+    "passengers": 1,
+    "smartwatch": 1,
+    "showed": 1,
+    "arjun": 1,
+    "which": 1,
+    "floors": 1,
+    "elevator": 1,
+    "stopped": 1
+  },
+  "query_patterns": [
+    "what is the notebook labeled in document",
+    "how many passengers are in the bus ",
+    "what the smartwatch showed ",
+    "at what time arjun woke up ?",
+    "at which floors elevator stopped "
+  ],
+  "sources_used": [
+    "sample data1.pdf (p.1)"
+  ],
+  "last_active": "2026-03-06T15:09:30.701184"
+}

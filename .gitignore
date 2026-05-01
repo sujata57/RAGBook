@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+venv/
+.env
+
+chroma_store/
+logs/
+*.log
+
+*.db
+*.sqlite3
+
+raw_docs/
+chat_history/

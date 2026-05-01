@@ -1,0 +1,52 @@
+{
+  "sessions_active": [
+    "data_science",
+    "test 7",
+    "test_7",
+    "village story"
+  ],
+  "frequent_topics": {
+    "science": 1,
+    "regression": 1,
+    "course": 2,
+    "objectives": 1,
+    "outcomes": 1,
+    "notebook": 1,
+    "labeled": 1,
+    "document": 1,
+    "passengers": 1,
+    "smartwatch": 1,
+    "showed": 1,
+    "arjun": 1,
+    "which": 1,
+    "floors": 1,
+    "elevator": 1,
+    "stopped": 1,
+    "heart": 1,
+    "community": 1,
+    "things": 1,
+    "vendor": 1,
+    "where": 1,
+    "elders": 1,
+    "discussion": 1,
+    "visitor": 1,
+    "often": 1,
+    "village": 1
+  },
+  "query_patterns": [
+    "what is data science",
+    "explain regression ",
+    "list the course objectives ",
+    "list the course outcomes",
+    "what is the notebook labeled in document",
+    "how many passengers are in the bus ",
+    "what the smartwatch showed ",
+    "at what time arjun woke up ?",
+    "at which floors elevator stopped ",
+    "what was the heart of the community ?",
+    "what things did vendor sold ",
+    "where elders sat for discussion",
+    "what the visitor often say about village "
+  ],
+  "last_active": "2026-03-06T15:32:53.579951"
+}

@@ -1,0 +1,12 @@
+[theme]
+base = "dark"
+backgroundColor = "#07070d"
+secondaryBackgroundColor = "#0a0a14"
+textColor = "#c0c0d0"
+primaryColor = "#ff5e1a"
+
+[ui]
+hideTopBar = false
+
+[client]
+showErrorDetails = false
